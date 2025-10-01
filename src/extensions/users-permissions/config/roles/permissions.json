@@ -1,0 +1,10 @@
+{
+  "public": {
+    "controllers": {
+      "api::candidato.candidato": {
+        "find": { "enabled": true },
+        "findOne": { "enabled": true }
+      }
+    }
+  }
+}
