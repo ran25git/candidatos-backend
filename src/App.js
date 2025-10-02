@@ -6,7 +6,8 @@ function App() {
 
   useEffect(() => {
     // 🔄 Carga la lista de candidatos desde la API de Strapi (ruta corregida)
-    fetch('http://localhost:1337/api/public/candidatos?populate=imageCAndidato')
+    fetch('https://candidatos-backend.onrender.com/api/candidatos')
+
       .then(res => res.json())
       .then(data => {
         setCandidatos(data.data || []);  // Protege contra null
